@@ -4,6 +4,7 @@
 - [Setup and Build](Setup-and-Build)
 - [Topics and Structure](Topics-and-Structure)
 - [Learning Notes](Learning-Notes)
+- [AI & Agent Lessons Learned](AI-Lessons-Learned)
 
 ---
 

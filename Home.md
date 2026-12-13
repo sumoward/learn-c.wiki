@@ -10,6 +10,7 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Setup and Build](Setup-and-Build)** — Make + GCC/Clang prerequisites, building all 10 lesson binaries, ASan/UBSan (`make asan`), Valgrind (`make valgrind`), and CI matrix
 - **[Topics and Structure](Topics-and-Structure)** — Block-layout & allocator flow diagram, `include/`, `src/`, `examples/`, `lessons/`, and `tests/`
 - **[Learning Notes](Learning-Notes)** — All 10 guided lessons (`01-pointers.md`–`10-typed-arena.md`), what to notice in `make demo`, and teaching-allocator guarantees
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Using ASan/UBSan, Valgrind, randomized stress tests, and multi-compiler CI as guardrails when AI agents write C
 
 ## What Was Explored Here
 
